@@ -1,0 +1,4 @@
+../my_task/Src/gui.c:8:6:GUI_Point	3
+../my_task/Src/gui.c:17:6:GUI_sprintf_char	9
+../my_task/Src/gui.c:54:6:GUI_sprintf_string	5
+../my_task/Src/gui.c:74:6:LCD_Clear	2

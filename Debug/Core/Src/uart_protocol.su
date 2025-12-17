@@ -1,0 +1,5 @@
+../Core/Src/uart_protocol.c:38:6:uart2_protocol_Init	16	static
+../Core/Src/uart_protocol.c:64:6:uart_data_parse	16	static
+../Core/Src/uart_protocol.c:138:6:task_set	40	static
+../Core/Src/uart_protocol.c:168:6:set_get_task_flag	16	static
+../Core/Src/uart_protocol.c:176:6:task_moni	40	static

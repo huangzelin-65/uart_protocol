@@ -1,0 +1,4 @@
+../my_task/Src/gui.c:8:6:GUI_Point	16	static
+../my_task/Src/gui.c:17:6:GUI_sprintf_char	40	static
+../my_task/Src/gui.c:54:6:GUI_sprintf_string	56	static
+../my_task/Src/gui.c:74:6:LCD_Clear	24	static
